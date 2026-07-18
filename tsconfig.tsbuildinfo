@@ -1,0 +1,1 @@
+{"root":["./src/App.tsx","./src/main.tsx","./src/components/ClipCard.tsx","./src/components/DriveBridge.tsx","./src/lib/db.ts","./src/lib/googleDrive.ts","./src/lib/higgsfield.ts","./src/lib/switchAlbum.ts"],"version":"5.9.3"}
